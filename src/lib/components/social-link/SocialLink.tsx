@@ -27,17 +27,17 @@ const SocialLink = function ({ model }) {
 					condition: details.type,
 					components: new Map<typeof details.type, () => JSX.Element>(
 						[
-							["Facebook", () => <Facebook />],
-							["Email", () => <Email />],
-							["GitHub", () => <Github />],
-							["Instagram", () => <Instagram />],
-							["WhatsApp", () => <WhatsApp />],
-							["Telegram", () => <Telegram />],
-							["X", () => <X />],
-							["YouTube", () => <Youtube />],
+							["Facebook", () => <Facebook size={20} />],
+							["Email", () => <Email size={20} />],
+							["GitHub", () => <Github size={20} />],
+							["Instagram", () => <Instagram size={20} />],
+							["WhatsApp", () => <WhatsApp size={20} />],
+							["Telegram", () => <Telegram size={20} />],
+							["X", () => <X size={20} />],
+							["YouTube", () => <Youtube size={20} />],
 						],
 					),
-					FallbackComponent: () => <Other />,
+					FallbackComponent: () => <Other size={20} />,
 				})}
 			/>
 		</a>
