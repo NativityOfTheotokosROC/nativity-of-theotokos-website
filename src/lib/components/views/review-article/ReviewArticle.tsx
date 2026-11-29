@@ -220,6 +220,22 @@ const ReviewArticle = function ({ model }) {
 					<div className="flex flex-col gap-6">
 						<div className="flex flex-col gap-6 gap-x-12 lg:flex-row">
 							<div className="flex flex-1 flex-col gap-3">
+								<Button
+									model={newReadonlyModel({
+										action() {
+											articleAuthorModal.interact({
+												type: "OPEN",
+												input: {
+													author: articleAuthor
+														.modelView.author,
+												},
+											});
+										},
+									})}
+									className="w-full"
+								>
+									{t("modifyAuthor")}
+								</Button>
 								<input
 									{...register("title.english")}
 									lang="en"
@@ -271,23 +287,6 @@ const ReviewArticle = function ({ model }) {
 										{errors.snippet?.english?.message}
 									</span>
 								)}
-
-								<Button
-									model={newReadonlyModel({
-										action() {
-											articleAuthorModal.interact({
-												type: "OPEN",
-												input: {
-													author: articleAuthor
-														.modelView.author,
-												},
-											});
-										},
-									})}
-									className="w-full"
-								>
-									{t("modifyAuthor")}
-								</Button>
 							</div>
 							<div className="flex flex-1 flex-col gap-3 md:max-w-[33em]">
 								<Controller

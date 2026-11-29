@@ -46,6 +46,7 @@ const ArticleAuthor = function ({ model }) {
 	} = useForm({
 		resolver: zodResolver(articleAuthorSchema),
 		defaultValues: getDefaultValues(modelView?.author),
+		mode: "onChange",
 	});
 	const confirmationDialog = useConfirmationDialog();
 	const imageUploader = useImageUploader();
