@@ -275,12 +275,12 @@ const ReviewArticle = function ({ model }) {
 										</>
 									)}
 								/>
-								<input
+								<textarea
 									{...register("snippet.english")}
 									lang="en"
-									className={`w-full overflow-clip rounded-lg border bg-white p-4 ${errors.snippet?.english ? "border-red-800" : "border-gray-400"}`}
+									className={`w-full resize-none rounded-lg border bg-white p-4 ${errors.snippet?.english ? "border-red-800" : "border-gray-400"}`}
 									placeholder={`${t("snippetField")} (${tMisc("optional")})`}
-									autoComplete="off"
+									rows={5}
 								/>
 								{errors.snippet?.english && (
 									<span className="text-sm text-red-800">
@@ -381,12 +381,12 @@ const ReviewArticle = function ({ model }) {
 										</>
 									)}
 								/>
-								<input
+								<textarea
 									{...register("image.caption.english")}
 									lang="en"
-									className={`w-full overflow-clip rounded-lg border bg-white p-4 ${errors.image?.caption?.english ? "border-red-800" : "border-gray-400"}`}
+									className={`w-full resize-none rounded-lg border bg-white p-4 ${errors.image?.caption?.english ? "border-red-800" : "border-gray-400"}`}
 									placeholder={t("imageCaptionField")}
-									autoComplete="off"
+									rows={3}
 								/>
 								{errors.image?.caption?.english && (
 									<span className="text-sm text-red-800">
