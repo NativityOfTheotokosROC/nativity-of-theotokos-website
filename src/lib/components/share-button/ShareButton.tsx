@@ -21,9 +21,9 @@ const ShareButton = function ({ model }) {
 					}}
 				>
 					{alternateVariant ? (
-						<Share2 strokeWidth={1.5} />
+						<Share2 size={20} strokeWidth={1.5} />
 					) : (
-						<Share strokeWidth={1.5} />
+						<Share size={20} strokeWidth={1.5} />
 					)}
 				</button>
 			)}

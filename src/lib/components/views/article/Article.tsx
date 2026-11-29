@@ -111,7 +111,7 @@ const Article = function ({ model }) {
 							<ShareButton
 								model={newReadonlyModel({
 									shareData: encodedShareData,
-									alternateVariant: true,
+									// alternateVariant: true,
 								})}
 							/>
 							<SocialLink
@@ -147,7 +147,7 @@ const Article = function ({ model }) {
 								link: `${path}/edit`,
 							})}
 						>
-							<EditIcon strokeWidth={1.5} />
+							<EditIcon size={20} strokeWidth={1.5} />
 						</ArticleInteractiveLink>
 					)}
 				</div>
