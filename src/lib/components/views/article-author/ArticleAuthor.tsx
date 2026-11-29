@@ -217,7 +217,7 @@ const ArticleAuthor = function ({ model }) {
 								</span>
 							)}
 						</>
-						<hr className="mt-10 w-full" />
+						<hr className="my-5 w-full" />
 						<>
 							<textarea
 								{...register("profile.description.english")}
