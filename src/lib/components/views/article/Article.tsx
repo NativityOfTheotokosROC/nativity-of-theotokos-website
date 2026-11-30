@@ -110,8 +110,7 @@ const Article = function ({ model }) {
 						<>
 							<ShareButton
 								model={newReadonlyModel({
-									shareData: encodedShareData,
-									// alternateVariant: true,
+									shareData,
 								})}
 							/>
 							<SocialLink
