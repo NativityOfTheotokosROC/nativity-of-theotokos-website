@@ -113,7 +113,7 @@ export function articleAuthorVIInterface({
 								notification: {
 									type: "success",
 									message: notification.t(
-										"articleAuthor.deleteProfile",
+										"articleAuthor.deleteProfileSuccess",
 									),
 								},
 							},
